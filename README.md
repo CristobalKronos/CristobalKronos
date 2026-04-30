@@ -16,9 +16,9 @@
 - 🌱 Estoy interesado en aprender de nuevas librerías de frontend, y quiero aprender y practicar realizando proyectos pequeños.
 - ⚡ Estoy buscando colaborar con proyectos pequeños y medianos, pero si me invitan a colaborar en un proyecto grande, con gusto me uno.
 - 📫 Pueden ponerte en contacto conmigo a través de un comentario por este medio o por correo electrónico: dondoncronos@gmail.com
-- 💬 Hablo principalmente Español, pero estoy implementando el Inglés en mis repositorios.
+- 💬 Hablo principalmente Español, y hablo algo de Inglés, estoy implementando el Inglés en mis repositorios.
 - 😄 Estaré muy agradecido de cualquier ayuda o comentario que me entreguen.
-- ✨ Mis lenguajes de programación preferidos son: Python y Java.
+- ✨ Mis lenguajes de programación preferidos son: Python y Java, pero no me cierro a otros lenguajes.
 
 <!--
 **CristobalKronos/CristobalKronos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
